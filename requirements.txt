@@ -1,0 +1,4 @@
+crewai==0.51.1
+langchain-openai==0.2.1
+python-dotenv==1.0.1
+openai==1.51.1
